@@ -27,5 +27,5 @@ python3 -m pip install blobconverter
 ```
 
 ```
-python3 -m blobconverter --onnx-model /path/to/model.onnx --shaves 6
+python3 -m blobconverter --openvino-xml /path/to/face-detection-retail-0004.xml --openvino-bin /path/to/face-detection-retail-0004.bin --shaves 7
 ```
