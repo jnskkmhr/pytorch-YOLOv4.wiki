@@ -19,3 +19,13 @@ Convert `.onnx` file to OpenVINO IR format
 ```
 mo --input_model yolov4.onnx --output_dir models/IRs --model_name yolov4
 ```
+
+## Convert OpenVINO IR to Myriad-X blob
+
+```
+python3 -m pip install blobconverter
+```
+
+```
+python3 -m blobconverter --onnx-model /path/to/model.onnx --shaves 6
+```
