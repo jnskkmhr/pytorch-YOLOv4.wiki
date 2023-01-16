@@ -5,6 +5,7 @@ conda create -n {env_name} python=3.7
 pip install -r requirements.txt
 ```
 
+## Get pre-trained darknet model from [here](https://github.com/AlexeyAB/darknet#pre-trained-models)
 
 ## Convert Darknet (`.weights` and `.cfg`)to PyTorch `.pth`/ ONNX `.onnx`
 
